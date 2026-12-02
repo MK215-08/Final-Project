@@ -1,0 +1,90 @@
+.about {
+    width: 100%;
+    padding: 40px 0px;
+}
+
+img {
+    width: 350px;
+    height: auto;
+    border-radius: 35px;
+}
+
+.main {
+    width: 1120px;
+    display:flex;
+    padding:25px;
+    max-width:95%;
+    margin: 0 auto;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.main_text {
+    width: 550px;
+}
+
+.main_text h1 {
+    font-size: 60px;
+    text-transform:capitalize;
+    margin-bottom: 20px;
+}
+
+.main_text h5 {
+    font-size: 30px;
+    text-transform:capitalize;
+    margin-bottom: 20px;
+}
+
+.main_text p {
+    font-size: 20px;
+    line-height:30px;
+    margin-bottom:15px;
+    letter-spacing: 1px;
+}
+
+.container {
+    display:flex;
+    justify-content: center;
+}
+
+.card {
+    background-color:rgb(227, 242, 255);
+    width:270px;
+    height:400px;
+    margin:10px;
+    border-radius:15px 15px 0 0;
+}
+
+.card_image {
+    height: 250px;
+    margin-bottom: 15px;
+    background-size: cover;
+}
+
+/*Backround-image: Can be used to link the pathway to the image of assigned class*/
+
+.card_1 {
+    background-image: url(./../images/IMG_0004.jpg);
+}
+
+.card_2 {
+    background-image: url(./../images/IMG_9575.JPG.jpg);
+}
+
+
+.card_3 {
+    background-image: url(./../images/channels4_profile.jpg);
+}
+
+.card p {
+    padding:10px;
+}
+
+.card:hover {
+    background-color: black;
+    color:aliceblue;
+    transform: scale(1.10);
+    transition: all 1s ease;
+}
+
+/*Both the transform and transition were used to enlarge the card once the cursor was above it*/

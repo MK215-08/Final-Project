@@ -1,0 +1,20 @@
+body {
+    background: linear-gradient(to right,#FF8000, #FFB266);
+    align-items: center;
+}
+
+img {
+    width:300px;
+    height:200px;
+    object-fit: fill;
+    object-position: bottom;
+    padding:5px;
+}
+
+.container {
+    display:flex;
+    max-width:1200px;
+    width:100%;
+    flex-wrap: wrap;
+    justify-content: center;
+}
