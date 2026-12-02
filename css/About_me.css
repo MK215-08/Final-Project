@@ -4,6 +4,7 @@
     box-sizing: border-box;
 }
 
+/* (*): used to reset all elements */
 nav {
     height: 80px;
     background: rgb(30, 43, 105);
@@ -93,6 +94,8 @@ footer {
     background: rgb(30, 43, 105);
 }
 
+
+/*main: used to isolate the topic of the webpage  */
 main {
     text-align:center;
     margin-top: 20%;
